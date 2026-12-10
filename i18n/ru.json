@@ -1,0 +1,29 @@
+{
+    "app_title": "Планировщик задач",
+    "menu": {
+        "add_task": "1. Добавить задачу",
+        "view_tasks": "2. Просмотреть задачи",
+        "export_excel": "3. Экспорт в Excel",
+        "print_report": "4. Печать отчёта",
+        "change_language": "5. Сменить язык",
+        "exit": "0. Выход"
+    },
+    "task": {
+        "title": "Название",
+        "description": "Описание",
+        "deadline": "Дедлайн (ДД.ММ.ГГГГ ЧЧ:ММ)",
+        "priority": "Приоритет (low/medium/high)",
+        "created": "✓ Задача успешно создана",
+        "deleted": "✓ Задача удалена",
+        "completed": "✓ Задача отмечена как выполненная"
+    },
+    "messages": {
+        "invalid_date": "✗ Неверный формат даты. Используйте ДД.ММ.ГГГГ ЧЧ:ММ",
+        "invalid_priority": "✗ Неверный приоритет. Допустимые значения: low, medium, high",
+        "invalid_email": "✗ Неверный формат email",
+        "no_tasks": "Список задач пуст",
+        "language_changed": "Язык изменён на русский",
+        "export_success": "Данные успешно экспортированы в Excel",
+        "report_generated": "Отчёт сформирован"
+    }
+}

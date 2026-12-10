@@ -1,0 +1,17 @@
+{
+    "app": {
+        "name": "Task Planner",
+        "version": "1.0.0",
+        "language": "ru"
+    },
+    "storage": {
+        "default_format": "json",
+        "auto_save": true,
+        "backup_enabled": true
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "planner.log",
+        "max_size_mb": 10
+    }
+}

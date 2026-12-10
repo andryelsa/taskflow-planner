@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Отчет по задачам</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #2b6cb0;
+            border-bottom: 2px solid #2b6cb0;
+            padding-bottom: 10px;
+        }
+        .date {
+            text-align: right;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        .stats {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .stats p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #2b6cb0;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 12px 24px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .print-btn:hover {
+            background: #218838;
+        }
+        @media print {
+            .print-btn { display: none; }
+            body { margin: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">🖨️ Печать</button>
+
+    <h1>Отчет по задачам</h1>
+    <div class="date">Дата формирования: 11.12.2026 00:28:42</div>
+
+    <div class="stats">
+        <p><strong>Всего задач:</strong> 2</p>
+        <p><strong>Выполнено:</strong> 0</p>
+        <p><strong>Активно:</strong> 2</p>
+        <p><strong>Просрочено:</strong> 0</p>
+    </div>
+
+    <h2>Список задач</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Название</th>
+                <th>Дедлайн</th>
+                <th>Приоритет</th>
+                <th>Статус</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+                <tr>
+                    <td>327383</td>
+                    <td>Сдать курсовую</td>
+                    <td>18.12.2026 23:59</td>
+                    <td>high</td>
+                    <td style="color: #ffc107; font-weight: bold;">Активно</td>
+                </tr>
+                <tr>
+                    <td>4913</td>
+                    <td>Тест</td>
+                    <td>15.12.2026 23:59</td>
+                    <td>medium</td>
+                    <td style="color: #ffc107; font-weight: bold;">Активно</td>
+                </tr>
+        </tbody>
+    </table>
+
+    <script>
+        // Автоматически вызываем диалог печати через 500мс после загрузки
+        window.onload = function() {
+            setTimeout(function() {
+                window.print();
+            }, 500);
+        };
+    </script>
+</body>
+</html>

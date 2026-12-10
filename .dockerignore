@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Логи и данные приложения
+*.log
+tasks.json
+tasks.xml
+tasks_report.xlsx
+tasks_report.docx
+report.html
+report.txt
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# ОС
+.DS_Store
+Thumbs.db

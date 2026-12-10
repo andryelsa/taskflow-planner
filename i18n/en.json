@@ -1,0 +1,29 @@
+{
+    "app_title": "Task Planner",
+    "menu": {
+        "add_task": "1. Add task",
+        "view_tasks": "2. View tasks",
+        "export_excel": "3. Export to Excel",
+        "print_report": "4. Print report",
+        "change_language": "5. Change language",
+        "exit": "0. Exit"
+    },
+    "task": {
+        "title": "Title",
+        "description": "Description",
+        "deadline": "Deadline (DD.MM.YYYY HH:MM)",
+        "priority": "Priority (low/medium/high)",
+        "created": "✓ Task created successfully",
+        "deleted": "✓ Task deleted",
+        "completed": "✓ Task marked as completed"
+    },
+    "messages": {
+        "invalid_date": "✗ Invalid date format. Use DD.MM.YYYY HH:MM",
+        "invalid_priority": "✗ Invalid priority. Allowed values: low, medium, high",
+        "invalid_email": "✗ Invalid email format",
+        "no_tasks": "Task list is empty",
+        "language_changed": "Language changed to English",
+        "export_success": "Data successfully exported to Excel",
+        "report_generated": "Report generated"
+    }
+}
