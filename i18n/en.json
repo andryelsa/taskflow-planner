@@ -1,29 +1,82 @@
 {
-    "app_title": "Task Planner",
+    "app_title": "TaskFlow - Task Planner",
     "menu": {
-        "add_task": "1. Add task",
-        "view_tasks": "2. View tasks",
-        "export_excel": "3. Export to Excel",
-        "print_report": "4. Print report",
-        "change_language": "5. Change language",
-        "exit": "0. Exit"
+        "add_task": "➕ Add Task",
+        "delete_task": "🗑 Delete",
+        "export_excel": "📊 Excel",
+        "export_word": "📝 Word",
+        "print_report": "🖨 Print",
+        "change_language": "🌐 Language",
+        "exit": "Exit"
+    },
+    "ui": {
+        "filters_title": "🔍 Filters:",
+        "status_filter": "Status:",
+        "priority_filter": "Priority:",
+        "search_filter": "Search:",
+        "search_placeholder": "Enter title...",
+        "reset_filters": "Reset",
+        "task_list_title": "Task list:",
+        "task_list_empty": "Task list is empty",
+        "no_tasks_match": "No tasks match filters",
+        "shown": "Shown",
+        "of": "of"
+    },
+    "filter": {
+        "all": "All",
+        "active": "Active",
+        "completed": "Completed",
+        "overdue": "Overdue"
     },
     "task": {
         "title": "Title",
         "description": "Description",
         "deadline": "Deadline (DD.MM.YYYY HH:MM)",
         "priority": "Priority (low/medium/high)",
-        "created": "✓ Task created successfully",
-        "deleted": "✓ Task deleted",
-        "completed": "✓ Task marked as completed"
+        "until": "until",
+        "overdue": "OVERDUE"
+    },
+    "dialog": {
+        "add_task": "Add Task",
+        "error": "Error",
+        "warning": "Warning",
+        "success": "Success",
+        "confirm_delete": "Confirm Deletion",
+        "select_task_first": "Please select a task first by clicking on it",
+        "delete_confirm_text": "Do you really want to delete this task?",
+        "task_deleted": "Task deleted:",
+        "task_created": "Task created successfully",
+        "task_list_empty": "Task list is empty",
+        "export_excel_success": "Data exported to tasks_report.xlsx",
+        "export_word_success": "Data exported to tasks_report.docx",
+        "print_success": "Report opened in browser!\nPrint dialog will appear automatically.",
+        "print_error": "Failed to open report"
+    },
+    "validation": {
+        "title_required": "Please enter a task title",
+        "invalid_date": "Invalid date format. Use DD.MM.YYYY HH:MM",
+        "invalid_priority": "Invalid priority. Allowed: low, medium, high"
+    },
+    "button": {
+        "save": "Save"
+    },
+    "lang": {
+        "select_prompt": "Select language:",
+        "changed_ru": "Language changed to Russian",
+        "changed_en": "Language changed to English"
     },
     "messages": {
-        "invalid_date": "✗ Invalid date format. Use DD.MM.YYYY HH:MM",
-        "invalid_priority": "✗ Invalid priority. Allowed values: low, medium, high",
-        "invalid_email": "✗ Invalid email format",
-        "no_tasks": "Task list is empty",
-        "language_changed": "Language changed to English",
-        "export_success": "Data successfully exported to Excel",
-        "report_generated": "Report generated"
+        "language_changed": "Language changed"
+    },
+    "help": {
+        "title": "Help",
+        "content": "TASKFLOW USER GUIDE\n\n1. ADDING A TASK\n- Click 'Add Task', fill in the fields.\n- Deadline format: DD.MM.YYYY HH:MM.\n\n2. DELETING A TASK\n- Click on a task in the list to select it.\n- Press 'Delete' button or Delete key.\n\n3. LANGUAGE SWITCHING\n- Click '🌐 Language' button to switch RU/EN.\n\n4. EXPORT AND PRINT\n- 'Excel' creates tasks_report.xlsx.\n- 'Word' creates tasks_report.docx.\n- 'Print' opens HTML in browser with auto-print.\n\n5. EXIT\n- 'Exit' button at the bottom right."
+    },
+    "about": {
+        "title": "About",
+        "description": "Task, event and to-do planner\nwith localization and export support",
+        "version": "TaskFlow (version 1.0)",
+        "author": "Created by: student gr. 10701124 Elsakov A.I.",
+        "year": "Minsk, BNTU, FITR, 2026"
     }
 }

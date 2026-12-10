@@ -1,29 +1,82 @@
 {
-    "app_title": "Планировщик задач",
+    "app_title": "TaskFlow - Планировщик задач",
     "menu": {
-        "add_task": "1. Добавить задачу",
-        "view_tasks": "2. Просмотреть задачи",
-        "export_excel": "3. Экспорт в Excel",
-        "print_report": "4. Печать отчёта",
-        "change_language": "5. Сменить язык",
-        "exit": "0. Выход"
+        "add_task": "➕ Добавить задачу",
+        "delete_task": "🗑 Удалить",
+        "export_excel": "📊 Excel",
+        "export_word": "📝 Word",
+        "print_report": "🖨 Печать",
+        "change_language": "🌐 Язык",
+        "exit": "Выход"
+    },
+    "ui": {
+        "filters_title": "🔍 Фильтры:",
+        "status_filter": "Статус:",
+        "priority_filter": "Приоритет:",
+        "search_filter": "Поиск:",
+        "search_placeholder": "Введите название...",
+        "reset_filters": "Сбросить",
+        "task_list_title": "Список задач:",
+        "task_list_empty": "Список задач пуст",
+        "no_tasks_match": "Нет задач, соответствующих фильтрам",
+        "shown": "Показано",
+        "of": "из"
+    },
+    "filter": {
+        "all": "Все",
+        "active": "Активные",
+        "completed": "Выполненные",
+        "overdue": "Просроченные"
     },
     "task": {
         "title": "Название",
         "description": "Описание",
         "deadline": "Дедлайн (ДД.ММ.ГГГГ ЧЧ:ММ)",
         "priority": "Приоритет (low/medium/high)",
-        "created": "✓ Задача успешно создана",
-        "deleted": "✓ Задача удалена",
-        "completed": "✓ Задача отмечена как выполненная"
+        "until": "до",
+        "overdue": "ПРОСРОЧЕНО"
+    },
+    "dialog": {
+        "add_task": "Добавить задачу",
+        "error": "Ошибка",
+        "warning": "Внимание",
+        "success": "Успех",
+        "confirm_delete": "Подтверждение удаления",
+        "select_task_first": "Сначала выберите задачу кликом мыши",
+        "delete_confirm_text": "Вы действительно хотите удалить задачу?",
+        "task_deleted": "Задача удалена:",
+        "task_created": "Задача успешно создана",
+        "task_list_empty": "Список задач пуст",
+        "export_excel_success": "Данные экспортированы в tasks_report.xlsx",
+        "export_word_success": "Данные экспортированы в tasks_report.docx",
+        "print_success": "Отчёт открыт в браузере!\nДиалог печати появится автоматически.",
+        "print_error": "Не удалось открыть отчёт"
+    },
+    "validation": {
+        "title_required": "Введите название задачи",
+        "invalid_date": "Неверный формат даты. Используйте ДД.ММ.ГГГГ ЧЧ:ММ",
+        "invalid_priority": "Неверный приоритет. Допустимые: low, medium, high"
+    },
+    "button": {
+        "save": "Сохранить"
+    },
+    "lang": {
+        "select_prompt": "Выберите язык:",
+        "changed_ru": "Язык изменён на русский",
+        "changed_en": "Language changed to English"
     },
     "messages": {
-        "invalid_date": "✗ Неверный формат даты. Используйте ДД.ММ.ГГГГ ЧЧ:ММ",
-        "invalid_priority": "✗ Неверный приоритет. Допустимые значения: low, medium, high",
-        "invalid_email": "✗ Неверный формат email",
-        "no_tasks": "Список задач пуст",
-        "language_changed": "Язык изменён на русский",
-        "export_success": "Данные успешно экспортированы в Excel",
-        "report_generated": "Отчёт сформирован"
+        "language_changed": "Язык изменён"
+    },
+    "help": {
+        "title": "Справка",
+        "content": "ИНСТРУКЦИЯ ПО ИСПОЛЬЗОВАНИЮ TASKFLOW\n\n1. ДОБАВЛЕНИЕ ЗАДАЧИ\n- Нажмите 'Добавить задачу', заполните поля.\n- Дедлайн в формате ДД.ММ.ГГГГ ЧЧ:ММ.\n\n2. УДАЛЕНИЕ ЗАДАЧИ\n- Кликните на задачу в списке, чтобы выделить её.\n- Нажмите кнопку 'Удалить' или клавишу Delete.\n\n3. СМЕНА ЯЗЫКА\n- Нажмите кнопку '🌐 Язык' для переключения RU/EN.\n\n4. ЭКСПОРТ И ПЕЧАТЬ\n- 'Excel' создает tasks_report.xlsx.\n- 'Word' создает tasks_report.docx.\n- 'Печать' открывает HTML в браузере с автопечатью.\n\n5. ВЫХОД\n- Кнопка 'Выход' внизу справа."
+    },
+    "about": {
+        "title": "О программе",
+        "description": "Планировщик задач, дел и событий\nс поддержкой локализации и экспорта",
+        "version": "TaskFlow (version 1.0)",
+        "author": "Составлена: студент гр. 10701124 Елсаков А.И.",
+        "year": "Минск, БНТУ, ФИТР, 2026 год"
     }
 }

@@ -2,7 +2,7 @@
     "app": {
         "name": "Task Planner",
         "version": "1.0.0",
-        "language": "ru"
+        "language": "en"
     },
     "storage": {
         "default_format": "json",
